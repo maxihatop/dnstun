@@ -1,0 +1,11 @@
+# dnstun config. Must be chmod 600.
+# key = value; '#' starts a comment; lines without '=' are ignored.
+
+token  = cfut_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  # API token: Zone.DNS Edit
+state  = /var/db/dnstun.state
+curl   = /usr/local/bin/curl     # cron PATH may not include it
+
+# domain = zone_id record_name   (one line per A record)
+domain = caaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa example1.com
+domain = cbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb example2.org
+
